@@ -32,6 +32,8 @@ def validate(line: str) -> None:
     assert line == line.strip(), "no leading/trailing whitespace"
     assert "  " not in line, "no double spaces"
     assert 15 <= len(line.split()) <= 30, "one breath, not a paragraph"
+    assert name.count("-") == 1, "keep the holiday name crisp and sayable"
+    assert "once" in ritual, "the ritual is a single small act, done today"
 
 
 def main() -> None:
